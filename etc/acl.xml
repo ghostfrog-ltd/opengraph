@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:framework:Acl/etc/acl.xsd">
+    <acl>
+        <resources>
+            <resource id="Magento_Backend::admin">
+                <!-- Optional: keep under Hub root if you like hierarchy
+                <resource id="GhostFrog_Hub::root">
+                  <resource id="GhostFrog_OpenGraph::config" title="Configure Open Graph" sortOrder="10"/>
+                </resource>
+                -->
+                <resource id="GhostFrog_OpenGraph::config" title="Configure Open Graph" sortOrder="10"/>
+            </resource>
+        </resources>
+    </acl>
+</config>

@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Store:etc/config.xsd">
+    <default>
+        <ghostfrog_opengraph>
+            <gf_hub>
+                <enabled>1</enabled>
+                <default_image></default_image>
+                <twitter_card>summary_large_image</twitter_card>
+                <enable_pdp>1</enable_pdp>
+                <enable_category>1</enable_category>
+                <enable_cms>1</enable_cms>
+            </gf_hub>
+        </ghostfrog_opengraph>
+    </default>
+</config>

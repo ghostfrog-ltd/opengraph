@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Backend:etc/menu.xsd">
+    <menu>
+        <add id="GhostFrog_OpenGraph::config"
+             title="Open Graph"
+             module="GhostFrog_OpenGraph"
+             parent="GhostFrog_Hub::hub"
+             sortOrder="10"
+             action="adminhtml/system_config/edit/section/ghostfrog_opengraph"
+             resource="GhostFrog_OpenGraph::config"/>
+    </menu>
+</config>
