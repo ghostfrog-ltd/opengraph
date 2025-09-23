@@ -1,11 +1,27 @@
 <?php
-/** @var $block \GhostFrog\OpenGraph\Block\Meta */
-if (!$block->isEnabled()) return;
+/** @var \Magento\Framework\View\Element\Template $block */
+/** @var \Magento\Framework\Escaper $escaper */
 
-$tags = array_filter($block->getDataForTags(), fn($v) => (string)$v !== '');
-$esc  = [$block, 'escapeHtml'];
-$esca = [$block, 'escapeHtmlAttr'];
+$ogTitle = (string)($block->getData('og_title') ?? '');
+$ogDesc  = (string)($block->getData('og_description') ?? '');
+$ogImage = (string)($block->getData('og_image') ?? '');
+$ogUrl   = (string)($block->getData('og_url')
+    ?? $block->getUrl('*/*/*', ['_current' => true, '_use_rewrite' => true]));
+$twCard  = (string)($block->getData('twitter_card') ?? 'summary_large_image');
+
+// defensive tidy
+$ogDesc = trim(strip_tags($ogDesc));
 ?>
-<?php foreach ($tags as $name => $value): ?>
-    <meta property="<?= $esca($name) ?>" content="<?= $esca($value) ?>" />
-<?php endforeach; ?>
+
+<!-- Open Graph -->
+<meta property="og:title" content="<?= $escaper->escapeHtmlAttr($ogTitle) ?>" />
+<meta property="og:description" content="<?= $escaper->escapeHtmlAttr($ogDesc) ?>" />
+<meta property="og:image" content="<?= $escaper->escapeUrl($ogImage) ?>" />
+<meta property="og:url" content="<?= $escaper->escapeUrl($ogUrl) ?>" />
+<meta property="og:type" content="website" />
+
+<!-- Twitter -->
+<meta name="twitter:card" content="<?= $escaper->escapeHtmlAttr($twCard) ?>" />
+<meta name="twitter:title" content="<?= $escaper->escapeHtmlAttr($ogTitle) ?>" />
+<meta name="twitter:description" content="<?= $escaper->escapeHtmlAttr($ogDesc) ?>" />
+<meta name="twitter:image" content="<?= $escaper->escapeUrl($ogImage) ?>" />
