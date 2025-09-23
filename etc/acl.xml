@@ -4,12 +4,9 @@
     <acl>
         <resources>
             <resource id="Magento_Backend::admin">
-                <!-- Optional: keep under Hub root if you like hierarchy
-                <resource id="GhostFrog_Hub::root">
-                  <resource id="GhostFrog_OpenGraph::config" title="Configure Open Graph" sortOrder="10"/>
-                </resource>
-                -->
-                <resource id="GhostFrog_OpenGraph::config" title="Configure Open Graph" sortOrder="10"/>
+                
+                <resource id="GhostFrog_OpenGraph::config" title="GhostFrog Open Graph" sortOrder="10"/>
+
             </resource>
         </resources>
     </acl>

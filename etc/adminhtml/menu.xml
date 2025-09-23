@@ -7,7 +7,7 @@
              module="GhostFrog_OpenGraph"
              parent="GhostFrog_Hub::hub"
              sortOrder="10"
-             action="adminhtml/system_config/edit/section/ghostfrog_opengraph"
+             action="admin/system_config/edit/section/gf_opengraph"
              resource="GhostFrog_OpenGraph::config"/>
     </menu>
 </config>

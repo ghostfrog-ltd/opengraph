@@ -1,0 +1,11 @@
+<?php
+/** @var $block \GhostFrog\OpenGraph\Block\Meta */
+if (!$block->isEnabled()) return;
+
+$tags = array_filter($block->getDataForTags(), fn($v) => (string)$v !== '');
+$esc  = [$block, 'escapeHtml'];
+$esca = [$block, 'escapeHtmlAttr'];
+?>
+<?php foreach ($tags as $name => $value): ?>
+    <meta property="<?= $esca($name) ?>" content="<?= $esca($value) ?>" />
+<?php endforeach; ?>

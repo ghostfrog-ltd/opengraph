@@ -1,0 +1,52 @@
+GhostFrog Ltd – Commercial Software License (EULA)
+Product: GhostFrog Open Graph (Magento 2 extension)
+Version: 1.1.0
+Copyright (c) 2025 GhostFrog Ltd
+
+1. GRANT OF LICENSE
+GhostFrog Ltd (“GhostFrog”) grants the purchaser (“Licensee”) a non-exclusive, non-transferable license to install and use the Product on ONE (1) Magento production instance (single production base URL) and up to TWO (2) non-production environments (e.g., staging, development) that are solely for that production instance.
+
+2. OWNERSHIP
+The Product is licensed, not sold. GhostFrog retains all right, title, and interest in and to the Product, including all intellectual property rights.
+
+3. PERMITTED USE
+Licensee may:
+- Install and use the Product as described in Section 1.
+- Modify the source code for Licensee’s own deployment(s) covered by this license.
+
+4. RESTRICTIONS
+Licensee may NOT:
+- Redistribute, resell, sublicense, rent, lease, lend, or otherwise make the Product available to any third party.
+- Share the Product outside the licensed organization or use it to provide the Product “as a service” to third parties.
+- Publish, disclose, or post the source code publicly.
+- Remove or alter any copyright, trademark, or proprietary notices.
+- Reverse engineer, decompile, or disassemble the Product except to the extent permitted by applicable law.
+
+5. UPDATES & SUPPORT
+Unless otherwise agreed in writing, GhostFrog may provide updates and fixes at its discretion. Access to updates or support may require an active support/updates agreement. Nothing in this EULA obligates GhostFrog to provide ongoing support, compatibility updates, or feature enhancements.
+
+6. THIRD-PARTY SOFTWARE
+The Product may interface with Magento and other third-party software that are subject to their own licenses. Licensee is responsible for complying with all applicable third-party terms.
+
+7. WARRANTY DISCLAIMER
+THE PRODUCT IS PROVIDED “AS IS” AND “AS AVAILABLE.” GHOSTFROG DISCLAIMS ALL WARRANTIES, WHETHER EXPRESS, IMPLIED, STATUTORY, OR OTHERWISE, INCLUDING WITHOUT LIMITATION ANY IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
+
+8. LIMITATION OF LIABILITY
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, IN NO EVENT SHALL GHOSTFROG BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY, OR PUNITIVE DAMAGES, OR ANY LOSS OF PROFITS, REVENUE, DATA, OR BUSINESS, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. GHOSTFROG’S TOTAL LIABILITY FOR ANY CLAIM RELATING TO THE PRODUCT SHALL NOT EXCEED THE LICENSE FEE PAID FOR THE PRODUCT.
+
+9. TERMINATION
+This license terminates automatically if Licensee breaches this EULA. Upon termination, Licensee must cease all use, remove all copies of the Product from all systems, and destroy any remaining copies.
+
+10. AUDIT
+With reasonable notice, GhostFrog may request confirmation of compliance (e.g., production base URL and the associated non-production environments). Licensee agrees to cooperate in good faith.
+
+11. GOVERNING LAW
+This EULA is governed by and construed in accordance with the laws of England and Wales, excluding its conflict-of-law rules. The courts of England and Wales shall have exclusive jurisdiction.
+
+12. ENTIRE AGREEMENT; AMENDMENTS
+This EULA constitutes the entire agreement regarding the Product and supersedes all prior or contemporaneous communications. Any amendments must be in writing and signed by GhostFrog.
+
+13. CONTACT
+Security or license questions: info@ghostfrog.co.uk
+
+By installing, copying, or using the Product, Licensee agrees to be bound by this EULA.

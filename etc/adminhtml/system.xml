@@ -2,52 +2,46 @@
 <config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
         xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Config:etc/system_file.xsd">
     <system>
-        <section id="ghostfrog_opengraph" translate="label" sortOrder="510"
-                 showInDefault="1" showInWebsite="1" showInStore="1">
+        <tab id="ghostfrog" translate="label" sortOrder="999">
+            <label>GhostFrog</label>
+        </tab>
+
+        <section id="gf_opengraph" translate="label" type="text" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1">
             <label>Open Graph</label>
             <tab>ghostfrog</tab>
             <resource>GhostFrog_OpenGraph::config</resource>
 
-            <group id="gf_hub" translate="label" sortOrder="10"
-                   showInDefault="1" showInWebsite="1" showInStore="1">
-                <label>Configuration</label>
+            <group id="general" translate="label" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1">
+                <label>General</label>
 
-                <field id="enabled" translate="label" type="select" sortOrder="10"
-                       showInDefault="1" showInWebsite="1" showInStore="1">
+                <field id="enabled" translate="label" type="select" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1">
                     <label>Enable</label>
                     <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
                 </field>
 
-                <field id="default_image" translate="label" type="text" sortOrder="20"
-                       showInDefault="1" showInWebsite="1" showInStore="1">
-                    <label>Default Image URL</label>
+                <field id="site_name" translate="label" type="text" sortOrder="20" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Site Name (og:site_name)</label>
                 </field>
 
-                <field id="twitter_card" translate="label" type="select" sortOrder="30"
-                       showInDefault="1" showInWebsite="1" showInStore="1">
+                <field id="default_title" translate="label" type="text" sortOrder="30" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Default Title</label>
+                </field>
+
+                <field id="default_description" translate="label" type="textarea" sortOrder="40" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Default Description</label>
+                </field>
+
+                <field id="default_image" translate="label" type="image" sortOrder="50" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Default Image</label>
+                    <backend_model>Magento\Config\Model\Config\Backend\Image</backend_model>
+                    <upload_dir config="system/filesystem/media" scope_info="1">ghostfrog/opengraph</upload_dir>
+                    <base_url type="media">ghostfrog/opengraph</base_url>
+                </field>
+
+                <field id="twitter_card" translate="label" type="select" sortOrder="60" showInDefault="1" showInWebsite="1" showInStore="1">
                     <label>Twitter Card Type</label>
-                    <comment>summary or summary_large_image</comment>
                     <source_model>GhostFrog\OpenGraph\Model\Config\Source\TwitterCard</source_model>
                 </field>
-
-                <field id="enable_pdp" translate="label" type="select" sortOrder="40"
-                       showInDefault="1" showInWebsite="1" showInStore="1">
-                    <label>Enable on Product Pages</label>
-                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
-                </field>
-
-                <field id="enable_category" translate="label" type="select" sortOrder="50"
-                       showInDefault="1" showInWebsite="1" showInStore="1">
-                    <label>Enable on Category Pages</label>
-                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
-                </field>
-
-                <field id="enable_cms" translate="label" type="select" sortOrder="60"
-                       showInDefault="1" showInWebsite="1" showInStore="1">
-                    <label>Enable on CMS &amp; Home</label>
-                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
-                </field>
-
             </group>
         </section>
     </system>

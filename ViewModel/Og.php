@@ -12,7 +12,7 @@ use Magento\Catalog\Api\ProductRepositoryInterface;
 use Magento\Catalog\Api\CategoryRepositoryInterface;
 use Magento\Catalog\Helper\Image as ImageHelper;
 use Magento\Cms\Api\PageRepositoryInterface;
-use GhostFrog\OpenGraph\Helper\Config;
+use GhostFrog\OpenGraph\Helper\Data;
 
 class Og implements ArgumentInterface
 {
@@ -25,7 +25,7 @@ class Og implements ArgumentInterface
         private CategoryRepositoryInterface $categoryRepo,
         private PageRepositoryInterface $pageRepo,
         private ImageHelper $imageHelper,
-        private Config $config
+        private Data $config
     ) {}
 
     public function isEnabled(): bool { return $this->config->enabled(); }

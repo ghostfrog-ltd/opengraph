@@ -1,24 +1,22 @@
 {
     "name": "ghostfrog/module-opengraph",
-    "description": "Adds Open Graph and Twitter Card meta tags.",
+    "description": "GhostFrog Open Graph: adds Open Graph and Twitter Card meta tags with category overrides and global defaults.",
     "type": "magento2-module",
-    "license": "GPL-3.0",
+    "version": "1.1.0",
+    "license": "proprietary",
     "authors": [
-        {
-            "name": "GhostFrog",
-            "email": "info@ghostfrog.co.uk"
-        }
+        { "name": "GhostFrog", "email": "info@ghostfrog.co.uk" }
     ],
-    "minimum-stability": "dev",
+    "minimum-stability": "stable",
+    "prefer-stable": true,
     "require": {
-        "ghostfrog/module-hub": "*"
+        "php": ">=8.1",
+        "magento/framework": "103.*",
+        "magento/module-catalog": "^104.0",
+        "ghostfrog/module-hub": "^1.1"
     },
     "autoload": {
-        "files": [
-            "registration.php"
-        ],
-        "psr-4": {
-            "GhostFrog\\OpenGraph\\": ""
-        }
+        "files": ["registration.php"],
+        "psr-4": { "GhostFrog\\OpenGraph\\": "" }
     }
 }
